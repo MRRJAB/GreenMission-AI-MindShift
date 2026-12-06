@@ -108,6 +108,9 @@ le solveur par défaut est SciPy / HiGHS, sans dépendance supplémentaire.
 | Simulation dynamique | événements du scénario ou manuels, gel des tâches, différences de plan, file d'attente |
 | Durabilité & Benchmark | comparaison des 5 approches (énergie / carbone / eau), expériences officielles |
 
+**Présentation** : https://drive.google.com/drive/folders/1oa3CCL25nBjWNYy4lDKF5s-4TtItpl_w
+(lien également dans [`presentation.txt`](presentation.txt)).
+
 **Vidéo de démonstration** : https://drive.google.com/file/d/14OP1Jk7v4cDuge5fgA1aJd4doksPVGT1/view
 (lien également dans [`video.txt`](video.txt)). Script de démonstration orale : [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
 
@@ -154,7 +157,7 @@ Détails : [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md), [`docs/LIMITATIONS.md`]
 |---|---|
 | Code + interface | ce dépôt |
 | Tests | `tests/`, rapport : `docs/TEST_REPORT.md` |
-| Présentation | `docs/presentation/GreenMission_AI.pptx` · dossier Drive : [`presentation.txt`](presentation.txt) |
+| Présentation | [Google Drive](https://drive.google.com/drive/folders/1oa3CCL25nBjWNYy4lDKF5s-4TtItpl_w) (`presentation.txt`) · version PPTX : `docs/presentation/GreenMission_AI.pptx` |
 | Vidéo de démonstration | [Google Drive](https://drive.google.com/file/d/14OP1Jk7v4cDuge5fgA1aJd4doksPVGT1/view) (`video.txt`) |
 | Résultats chiffrés | `results/` |
 
