@@ -1,0 +1,4 @@
+﻿Indicateur,Plan nominal — valeurs nominales,Plan nominal — valeurs prudentes (µ+kσ),Plan robuste — valeurs nominales,Plan robuste — valeurs prudentes (µ+kσ),Budget,Plan nominal tient le budget en prudent ?,Plan robuste tient le budget en prudent ?
+Énergie (Wh),11.1234,14.683,9.126,11.9633,12.0,NON,oui
+Carbone (gCO2e),3.0097,3.9361,2.3195,3.0004,,,
+Eau (mL),31.2402,39.7711,22.3574,27.5614,,,

@@ -1,0 +1,6 @@
+﻿Événement,Instant (s),Description,Statut,Tâches replanifiées,Énergie dépensée (Wh),Énergie engagée (Wh),Énergie planifiée (Wh),Énergie décalée (Wh),Tâches en file d'attente
+Plan initial,0.0,Première optimisation du workflow.,OPTIMAL,10,0.0,0.0,14.0498,0.0,0
+Avancement du temps,30.0,Le temps avance de 30.0 s (t = 30.0 s).,OPTIMAL,0,1.9974,4.1428,14.0498,0.0,0
+Nouvelle tâche,30.0,"Arrivée de la tâche urgente « Réponse urgente à une réclamation client » (writing, 1000 tokens, priorité critical).",OPTIMAL,4,1.9974,4.1428,15.6548,0.0,0
+Budget modifié,30.0,Budget énergie : 30.0 → 15.0 Wh.,OPTIMAL,6,1.9974,4.1428,14.3334,1.3214,1
+Modèle indisponible,30.0,Gemini 2.5 Flash (Vertex) indisponible. Les tâches déjà en cours sur ce modèle (Résumé du dossier) se terminent normalement (règle : une tâche démarrée n'est jamais interrompue).,OPTIMAL,5,1.9974,4.1428,14.7636,4.5703,3

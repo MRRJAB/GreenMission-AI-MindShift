@@ -1,0 +1,4 @@
+-r requirements.txt
+# Génération de la présentation et des captures (scripts dans docs/ et experiments/)
+python-pptx==1.0.2
+pypdf

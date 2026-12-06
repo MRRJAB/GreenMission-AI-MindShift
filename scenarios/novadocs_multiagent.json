@@ -1,0 +1,180 @@
+{
+  "name": "NovaDocs — traitement multi-agents d'un dossier client",
+  "synthetic": true,
+  "disclaimer": "Scénario métier FICTIF. Les tâches, priorités, délais et budgets sont synthétiques et servent à la démonstration. Toutes les caractéristiques des LLM (consommations, latences, benchmarks) proviennent du dataset officiel master_environmental_dataset.csv.",
+  "description": "Une plateforme multi-agents reçoit un dossier client (contrat, pièces jointes, demande de dédommagement). Dix agents IA doivent extraire, traduire, résumer, analyser, vérifier et rédiger. Certaines tâches sont critiques et obligatoires, d'autres peuvent attendre.",
+  "settings": {
+    "energy_budget_wh": 30.0,
+    "carbon_budget_g": null,
+    "water_budget_ml": null,
+    "concurrency": 2,
+    "robust_k": 1.0
+  },
+  "tasks": [
+    {
+      "task_id": "T01",
+      "name": "Extraction des données du contrat",
+      "task_type": "extraction",
+      "output_tokens": 300,
+      "min_capability": 45,
+      "priority": "high",
+      "arrival_s": 0,
+      "deadline_s": 120,
+      "deferrable": false,
+      "depends_on": []
+    },
+    {
+      "task_id": "T02",
+      "name": "Traduction FR→EN des pièces jointes",
+      "task_type": "translation",
+      "output_tokens": 1000,
+      "min_capability": 50,
+      "priority": "normal",
+      "arrival_s": 0,
+      "deadline_s": 400,
+      "deferrable": true,
+      "depends_on": []
+    },
+    {
+      "task_id": "T03",
+      "name": "Résumé du dossier",
+      "task_type": "summarization",
+      "output_tokens": 1000,
+      "min_capability": 55,
+      "priority": "normal",
+      "arrival_s": 0,
+      "deadline_s": 400,
+      "deferrable": true,
+      "depends_on": [
+        "T01"
+      ]
+    },
+    {
+      "task_id": "T04",
+      "name": "Analyse du risque juridique",
+      "task_type": "reasoning",
+      "output_tokens": 1500,
+      "min_capability": 55,
+      "priority": "critical",
+      "arrival_s": 0,
+      "deadline_s": 300,
+      "deferrable": false,
+      "depends_on": [
+        "T01"
+      ]
+    },
+    {
+      "task_id": "T05",
+      "name": "Script d'export vers le CRM",
+      "task_type": "coding",
+      "output_tokens": 1000,
+      "min_capability": 60,
+      "priority": "normal",
+      "arrival_s": 0,
+      "deadline_s": 600,
+      "deferrable": true,
+      "depends_on": []
+    },
+    {
+      "task_id": "T06",
+      "name": "Vérification de cohérence",
+      "task_type": "instruction_following",
+      "output_tokens": 300,
+      "min_capability": 55,
+      "priority": "high",
+      "arrival_s": 0,
+      "deadline_s": 500,
+      "deferrable": false,
+      "depends_on": [
+        "T03",
+        "T04"
+      ]
+    },
+    {
+      "task_id": "T07",
+      "name": "Rédaction du rapport final",
+      "task_type": "writing",
+      "output_tokens": 1500,
+      "min_capability": 50,
+      "priority": "high",
+      "arrival_s": 0,
+      "deadline_s": 700,
+      "deferrable": false,
+      "depends_on": [
+        "T06"
+      ]
+    },
+    {
+      "task_id": "T08",
+      "name": "Calcul des pénalités contractuelles",
+      "task_type": "math",
+      "output_tokens": 300,
+      "min_capability": 60,
+      "priority": "normal",
+      "arrival_s": 0,
+      "deadline_s": 500,
+      "deferrable": true,
+      "depends_on": [
+        "T01"
+      ]
+    },
+    {
+      "task_id": "T09",
+      "name": "Note administrative interne",
+      "task_type": "writing",
+      "output_tokens": 300,
+      "min_capability": 35,
+      "priority": "low",
+      "arrival_s": 0,
+      "deadline_s": null,
+      "deferrable": true,
+      "depends_on": []
+    },
+    {
+      "task_id": "T10",
+      "name": "Veille réglementaire du secteur",
+      "task_type": "factual_qa",
+      "output_tokens": 1000,
+      "min_capability": 30,
+      "priority": "low",
+      "arrival_s": 0,
+      "deadline_s": null,
+      "deferrable": true,
+      "depends_on": []
+    }
+  ],
+  "dynamic_events": [
+    {
+      "kind": "advance",
+      "seconds": 30,
+      "label": "30 s s'écoulent : les premières tâches sont terminées ou en cours"
+    },
+    {
+      "kind": "add_task",
+      "label": "Arrivée d'une réclamation client urgente",
+      "task": {
+        "task_id": "U01",
+        "name": "Réponse urgente à une réclamation client",
+        "task_type": "writing",
+        "output_tokens": 1000,
+        "min_capability": 50,
+        "priority": "critical",
+        "arrival_s": 30,
+        "deadline_s": 400,
+        "deferrable": false,
+        "depends_on": []
+      }
+    },
+    {
+      "kind": "set_budget",
+      "metric": "energy",
+      "value": 15.0,
+      "label": "La direction réduit le budget énergétique à 15 Wh"
+    },
+    {
+      "kind": "unavailable",
+      "model": null,
+      "label": "Le modèle le plus sollicité devient indisponible"
+    }
+  ]
+}

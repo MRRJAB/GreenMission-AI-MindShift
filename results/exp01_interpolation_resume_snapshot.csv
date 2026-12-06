@@ -1,0 +1,7 @@
+﻿Estimateur,Grandeur,n,MAPE (%),Erreur absolue médiane (%),Biais moyen (%),P90 |erreur| (%),Max |erreur| (%)
+Interpolation linéaire par morceaux,Énergie,51,31.02,18.2,28.71,59.27,249.0
+Interpolation linéaire par morceaux,Carbone,51,31.02,18.2,28.71,59.27,249.0
+Interpolation linéaire par morceaux,Eau,51,31.02,18.2,28.71,59.27,249.0
+Modèle physique calibré,Énergie,51,31.63,17.58,25.72,58.72,248.26
+Modèle physique calibré,Carbone,51,31.63,17.58,25.72,58.72,248.26
+Modèle physique calibré,Eau,51,31.63,17.58,25.72,58.72,248.26

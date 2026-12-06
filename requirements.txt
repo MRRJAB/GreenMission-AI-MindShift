@@ -1,0 +1,13 @@
+# Versions testées (Python 3.11, Windows 11) — voir docs/TEST_REPORT.md
+numpy==2.4.6
+pandas==3.1.2
+scipy==1.17.1        # moteur exact : scipy.optimize.milp (HiGHS)
+streamlit==1.68.0
+plotly==7.2.0
+pyarrow==26.0.1      # requis par st.dataframe
+
+# Tests
+pytest==9.2.0
+
+# Optionnel — solveur alternatif (non requis ; bloqué sur la machine de développement)
+# ortools>=9.10

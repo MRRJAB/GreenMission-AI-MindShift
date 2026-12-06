@@ -1,0 +1,8 @@
+﻿Relation vérifiée,Formule,n,Ratio médian,Écart relatif max,P5 ratio,P95 ratio
+Combined = moyenne de Min et Max (énergie),(Mean Min + Mean Max) / 2 = Mean Combined,164,1.0,4.520503971150447e-09,,
+Std Combined = moyenne des Std Min et Max (énergie),(Std Min + Std Max) / 2 = Std Combined,164,1.0,8.668319084748077e-08,,
+Carbone = Énergie × CIF,gCO2e = Wh × kgCO2e/kWh,164,1.0,1.0444885067961707e-08,,
+Eau source = Énergie × WUE source,mL = Wh × L/kWh,164,1.0,2.1336099553792565e-09,,
+Eau site = Énergie / PUE × WUE site,mL = (Wh / PUE) × L/kWh,164,1.0,3.5698966005526245e-08,,
+Eau totale = site + source,site + source = Site & Source,164,1.0,1.6093013588402982e-09,,
+Énergie Max ≈ P_eff × moyenne des 5 scénarios (TTFT + x / débit),P_eff · mean_i(f_i + x/v_i) · 1000/3600,164,1.0193,0.16082560535680135,1.0,1.0866

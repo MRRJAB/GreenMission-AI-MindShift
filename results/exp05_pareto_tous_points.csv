@@ -1,0 +1,15 @@
+﻿Stratégie,Énergie (Wh),Carbone (gCO2e),Eau (mL),Temps total (s),Capacité pondérée,Tâches exécutées,Tâches reportées,Méthode
+Écologique,14.0498,3.8297,39.549,87.9,55.01,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+Orientée qualité,29.4135,9.5282,130.828,105.2,63.43,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+Orientée performance,25.499,8.4929,120.51,65.0,58.66,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+Équilibrée,25.4621,8.3949,108.955,97.2,63.07,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+ε(capability) = 55,14.0498,3.8297,39.549,87.9,55.01,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+ε(capability) = 55.9,14.2725,3.9994,39.028,88.4,57.13,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+ε(capability) = 56.9,14.2725,3.9994,39.028,88.4,57.13,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+ε(capability) = 57.8,15.3053,4.6028,51.302,112.2,59.25,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+ε(capability) = 58.8,15.3053,4.6028,51.302,112.2,59.25,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+ε(capability) = 59.7,15.6078,4.7056,52.699,89.0,59.91,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+ε(capability) = 60.6,16.9309,5.3305,64.014,89.0,60.84,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+ε(capability) = 61.6,18.4704,5.8316,70.462,91.3,61.58,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+ε(capability) = 62.5,22.3544,7.3349,94.659,97.2,62.58,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
+ε(capability) = 63.4,29.4135,9.5282,130.828,105.2,63.43,10,0,MILP exact (SciPy / HiGHS) + ordonnancement exact
