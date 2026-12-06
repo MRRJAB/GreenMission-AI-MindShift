@@ -108,9 +108,8 @@ le solveur par défaut est SciPy / HiGHS, sans dépendance supplémentaire.
 | Simulation dynamique | événements du scénario ou manuels, gel des tâches, différences de plan, file d'attente |
 | Durabilité & Benchmark | comparaison des 5 approches (énergie / carbone / eau), expériences officielles |
 
-Vidéo de démonstration : [`assets/demo_greenmission.mp4`](assets/demo_greenmission.mp4) —
-**diaporama muet sous-titré de captures réelles** de l'application (1 min 39), régénérable avec
-`python assets/make_demo_video.py`. Script de démonstration orale : [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
+**Vidéo de démonstration** : https://drive.google.com/file/d/14OP1Jk7v4cDuge5fgA1aJd4doksPVGT1/view
+(lien également dans [`video.txt`](video.txt)). Script de démonstration orale : [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md).
 
 ## 6. Architecture
 
@@ -131,7 +130,7 @@ experiments/                scripts reproductibles → results/*.csv
 scenarios/                  scénario de démonstration NovaDocs (synthétique, étiqueté)
 tests/                      pytest (données, modèles, optimiseur, Pareto, dynamique, UI)
 docs/                       méthodologie, limites, usage des données, rapport dataset, tests, deck
-assets/                     captures d'écran, vidéo, script de génération
+assets/                     captures d'écran, vidéo
 ```
 
 ## 7. Données et honnêteté méthodologique
@@ -155,8 +154,8 @@ Détails : [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md), [`docs/LIMITATIONS.md`]
 |---|---|
 | Code + interface | ce dépôt |
 | Tests | `tests/`, rapport : `docs/TEST_REPORT.md` |
-| Présentation (11 diapositives) | `docs/presentation/GreenMission_AI.pptx` |
-| Vidéo (diaporama muet) | `assets/demo_greenmission.mp4` |
+| Présentation | `docs/presentation/GreenMission_AI.pptx` · dossier Drive : [`presentation.txt`](presentation.txt) |
+| Vidéo de démonstration | [Google Drive](https://drive.google.com/file/d/14OP1Jk7v4cDuge5fgA1aJd4doksPVGT1/view) (`video.txt`) |
 | Résultats chiffrés | `results/` |
 
 ## 9. Licence
